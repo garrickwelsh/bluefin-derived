@@ -47,7 +47,6 @@ RUN if [[ "${FEDORA_MAJOR_VERSION}" == "rawhide" ]]; then \
       alacritty kitty helix neovim fira-code-fonts \
       waybar swaybg wofi grim slurp swaylock \
       dunst pipewire pipewire-pulseaudio pipewire-utils pulseaudio-utils \
-      tealdeer \
       NetworkManager-tui \
       rsync \
       spice-gtk-tools \
